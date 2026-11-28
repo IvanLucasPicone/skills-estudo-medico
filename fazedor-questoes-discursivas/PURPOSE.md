@@ -13,3 +13,4 @@ os relatos pessoais e os caminhos da wiki não são dependências públicas. A e
 cadernos usa uma base única e as ferramentas disponíveis, sem exigir o exportador privado.
 Atualização de distribuição autorizada em 01/10/2026; conferência estrutural não equivale
 a validação clínica dos materiais que vierem a ser gerados.
+Atualização de 28/11/2026: aula contra diretriz, trazida das fontes canônicas.

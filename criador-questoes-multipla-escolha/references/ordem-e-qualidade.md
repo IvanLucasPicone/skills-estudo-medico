@@ -70,6 +70,12 @@ não legitimá-lo como primeira ordem. Se há percurso válido mais curto, recla
    conteúdo cobrável de aprofundamento usado para explicar. Diretriz externa confere precisão;
    não amplia automaticamente o programa. Restrições temporárias de uma turma pertencem ao seu
    workflow, com data, e não viram proibições gerais das skills.
+   Havendo direcionamento do professor (lista do que será cobrado), ele é o escopo de todo item,
+   inclusive em bloco extra: cada questão cobre um item da lista, e o item fica registrado na
+   linha de fonte. Conteúdo da aula fora da lista só entra como distrator ou explicação. Antes de
+   entregar, conferir item a item que nenhuma questão cai fora da lista e que nenhum item ficou
+   sem questão. Prova-modelo do professor dita formato e nível, não amplia o escopo. Razão: quem
+   estuda pelo direcionamento precisa conseguir resolver o lote.
 2. Montar matriz com tema, objetivo, formato e ordem pretendida. Em lotes gerais de pelo menos
    três itens avaliáveis, contemplar as três ordens. Justificar a distribuição pela finalidade e
    pelo conteúdo; não inventar porcentagens atribuídas à banca. Pedido explícito ou reprodução

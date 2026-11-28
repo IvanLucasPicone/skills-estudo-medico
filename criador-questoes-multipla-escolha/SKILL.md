@@ -57,6 +57,13 @@ a resposta e comentários que expliquem o raciocínio. Retirar o caso e manter a
 sem perda é sinal de contexto decorativo. Evitar baterias de perguntas diretas sobre fatos
 isolados; contextualizar sem inventar fatos atribuídos ao professor.
 
+## Aula contra diretriz
+
+Em material de disciplina com professor, quando o slide ou a fala do professor diverge da
+diretriz atual, o valor do professor é a resposta: o gabarito e o comentário da alternativa correta seguem a aula. A diretriz
+entra em nota curta, com nome e ano. Não trocar o valor da aula pelo da diretriz nem cobrar a
+diretriz como resposta.
+
 ## Conferência do caso antes da entrega (feedback de 26/09/2026)
 
 Aplicar a cada objetiva clínica, inclusive aos itens finais e extras de um lote:
